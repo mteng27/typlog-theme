@@ -1,0 +1,5 @@
+{
+  "name": "Typlog Theme Architect",
+  "description": "A visual playground to design, preview, and generate clean, minimalist themes for Typlog blogs using Gemini AI.",
+  "requestFramePermissions": []
+}
